@@ -1,0 +1,7 @@
+gradio
+scikit-learn
+sentence-transformers    # optional but recommended
+faiss-cpu                # optional if you want faiss
+python-Levenshtein
+radon
+gradio
